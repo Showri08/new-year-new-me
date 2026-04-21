@@ -79,22 +79,30 @@ section{
     text-align: center;
     
 }
+.plan-title{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom:55.7px ;
+}
 .plan-items{
     display: flex;
     justify-content: space-around;
-    gap: 35px; ;
+    gap: 35px;
+   
+
+
 }
 .plan{
     height: 185.3px;
 
 }
 .skill-title{
-    font: 30px;
+    font-size: 30px;
     font-weight: bold;
 }
 .skill-decription{
-    font: 25px;
-    font-weight: medium;
+    font-size: 25px;
+    color:  #737272;
 }
 .plan-icon{
     height: 92.96px;
@@ -137,4 +145,57 @@ section{
 .dibba{
     margin-left: 64px;
   
+}
+
+/* footer */
+footer{
+    display: flex;
+    background: #151414;
+    height: 557px;
+    margin-top: 130px;
+    justify-content: space-between;
+    align-items: center;
+}
+.white{
+    color: #FFFFFF;
+
+}
+.email{
+    background-color: #151414;
+}
+.fd1{
+    padding-left: 230px;
+}
+.fdh2{
+    padding-right:229px ;
+}
+.fdp1{
+    padding-top: 16px;
+    padding-bottom: 24px;
+}
+.fdp2{
+    padding-bottom: 16px;
+}
+.fdp3{
+    padding-bottom: 32px;
+}
+.fd1h{
+    font-size: 45px;
+    font-weight: bold;
+}
+.social-links{
+    height: 46px;
+    display: flex;
+    gap:17px ;
+   
+}
+.subscribe{
+    display: flex;
+    flex-direction: column;
+}
+.sub{
+    background-color: #FFFFFF;
+    color: #FD6E0A;
+    font-size: 20px;
+    font-weight: 600;
 }
