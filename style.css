@@ -198,4 +198,10 @@ footer{
     color: #FD6E0A;
     font-size: 20px;
     font-weight: 600;
+    padding: 20px 36px;
+    border-radius: 5px;
+}
+.email{
+    margin-top: 32px;
+    margin-bottom: 16px;
 }
